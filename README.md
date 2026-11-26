@@ -70,9 +70,9 @@ O topo da pilha é representado à esquerda. O autômato possui **17 transiçõe
 
 A linguagem reconhecida é:
 
-\[
-L(M)=\{q^{n_1}pc^{n_2}pb^{n_3}pj^{n_4}pJ^{n_4}B^{n_3}C^{n_2}Q^{n_1}f\mid n_i\geq1\}
-\]
+$$
+L(M)=\{q^{n_1}pc^{n_2}pb^{n_3}pj^{n_4}pJ^{n_4}B^{n_3}C^{n_2}Q^{n_1}f \mid n_i\geq1\}
+$$
 
 A linguagem é **não regular**. A demonstração está documentada em [`docs/nao-regularidade.md`](docs/nao-regularidade.md).
 
