@@ -148,7 +148,9 @@ export const CLUES = {
     title: 'A receita na despensa',
     lines: [
       'Um cartão com desenhos no lugar de palavras, numerados:',
-      '1 — um ovo.   2 — um pote de farinha.   3 — um pote com uma estrela na tampa.',
+      '1 — um ovo.',
+      '2 — um pote de farinha.',
+      '3 — um pote com uma estrela na tampa.',
       '4 — um relógio sem ponteiros e a frase: “nada em especial: espere”.',
       'No cantinho, a lápis: “mexa na ordem; o bolo percebe”.',
     ],
