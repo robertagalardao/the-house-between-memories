@@ -8,6 +8,14 @@
   <em>Uma jornada entre memórias, símbolos e o caminho de volta para si mesma.</em>
 </p>
 
+## 🕯️ Conceito e história
+
+*The House Between Memories* nasceu da reflexão sobre o processo de crescer e sobre como, ao longo do tempo, podemos acabar deixando para trás partes de quem éramos na infância. A imaginação, a curiosidade, a liberdade de brincar e a maneira simples de enxergar o mundo podem se perder em meio às expectativas e responsabilidades da vida adulta.
+
+O jogo acompanha uma personagem que se encontra nesse conflito. A casa, construída como um espaço simbólico e surreal, representa suas lembranças e aspectos de si mesma que foram esquecidos ou deixados de lado. Cada cômodo guarda fragmentos que a ajudam a reconstruir esse caminho, até que ela se aproxime de uma compreensão sobre quem é e sobre o que não precisava ter abandonado.
+
+Mais do que uma história sobre recuperar memórias, o jogo busca transmitir a ideia de que crescer não significa apagar a criança que fomos, mas aprender a levar essa parte de nós ao longo da vida.
+
 ## 🎮 Sobre o jogo
 
 A protagonista percorre cinco ambientes, cada um ligado a uma lembrança e a uma etapa do autômato:
