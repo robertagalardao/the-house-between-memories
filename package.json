@@ -1,0 +1,15 @@
+{
+  "name": "the-house-between-memories",
+  "version": "0.1.0",
+  "description": "The House Between Memories — jogo 2D cuja lógica é um Autômato de Pilha (PDA). Trabalho de LFA.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "export": "node tools/export.js",
+    "export:check": "node tools/export.js --check"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

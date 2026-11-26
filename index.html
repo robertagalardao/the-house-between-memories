@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The House Between Memories</title>
+  <meta name="description" content="Um jogo 2D de exploração cuja lógica é um autômato de pilha (PDA). Trabalho de Linguagens Formais e Autômatos.">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>The House Between Memories</h1>
+      <p class="tagline">Somewhere between who we were and who we became.</p>
+    </div>
+    <div class="top-actions">
+      <button class="btn" id="btn-notebook" type="button">Caderno <kbd>C</kbd></button>
+      <button class="btn ghost" id="btn-restart" type="button">Reiniciar partida</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="stage" aria-label="Jogo">
+      <div class="viewport" id="viewport">
+        <canvas id="game" aria-label="Casa em pixel art"></canvas>
+
+        <div class="hud-chip" id="hud-room">—</div>
+        <div class="hud-mode" id="hud-mode">Modo Livre</div>
+        <div class="hud-hand" id="hud-hand" hidden></div>
+        <div class="hud-top" id="hud-top" hidden></div>
+        <div class="toast" id="toast" hidden role="status"></div>
+        <div class="dialog" id="dialog" hidden></div>
+
+        <div class="overlay title" id="title-screen">
+          <div class="title-card">
+            <p class="eyebrow">um jogo sobre voltar para si</p>
+            <h2>The House Between Memories</h2>
+            <p class="tagline">Somewhere between who we were and who we became.</p>
+            <div class="mode-pick" role="radiogroup" aria-label="Modo de jogo">
+              <label class="mode-opt">
+                <input type="radio" name="mode" value="free" checked>
+                <span><b>Livre</b><small>Ações sem transição são bloqueadas; o PDA não muda.</small></span>
+              </label>
+              <label class="mode-opt">
+                <input type="radio" name="mode" value="strict">
+                <span><b>Estrito</b><small>Ações sem transição rejeitam a execução.</small></span>
+              </label>
+            </div>
+            <button class="btn primary big" id="btn-start" type="button">Entrar na casa</button>
+            <p class="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> mover · <kbd>E</kbd> examinar · <kbd>C</kbd> caderno</p>
+            <p class="proto">Cinco cômodos, cinco estados do PDA. Um jogo sobre voltar para si.</p>
+          </div>
+        </div>
+
+        <div class="overlay final" id="final-overlay" hidden>
+          <div class="final-card" id="final-card"></div>
+        </div>
+
+        <div class="overlay end" id="end-overlay" hidden>
+          <div class="end-card" id="end-card"></div>
+        </div>
+      </div>
+      <p class="stage-foot">
+        <kbd>WASD</kbd> mover · <kbd>E</kbd> examinar · segure contra uma porta para empurrá-la · <kbd>C</kbd> caderno
+      </p>
+    </section>
+
+    <aside class="side" aria-label="Autômato de pilha">
+      <div class="side-head">
+        <span class="live-dot"></span>
+        <div>
+          <b>Autômato de Pilha (PDA)</b>
+          <small>Aventura e roteiro executam o mesmo motor</small>
+        </div>
+      </div>
+      <nav class="tabs" role="tablist">
+        <button role="tab" class="tab active" data-tab="adventure" aria-selected="true">Aventura</button>
+        <button role="tab" class="tab" data-tab="script" aria-selected="false">Roteiro</button>
+        <button role="tab" class="tab" data-tab="formal" aria-selected="false">Definição formal</button>
+      </nav>
+
+      <section class="tab-panel" id="tab-adventure">
+        <div class="mode-switch" role="group" aria-label="Modo de execução">
+          <button type="button" class="seg active" data-mode="free" title="Ações sem transição são bloqueadas e o PDA não muda">Livre</button>
+          <button type="button" class="seg" data-mode="strict" title="Ações sem transição rejeitam a execução">Estrito</button>
+        </div>
+        <div id="adv-view"></div>
+        <div class="btn-row">
+          <button class="btn" id="btn-finish" type="button" title="Declara o fim da entrada: aceita só se o estado atual é final">Encerrar entrada</button>
+          <button class="btn" id="btn-to-script" type="button">Levar para o roteiro</button>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="tab-script" hidden></section>
+      <section class="tab-panel" id="tab-formal" hidden></section>
+    </aside>
+  </main>
+
+  <div class="notebook" id="notebook" hidden></div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
